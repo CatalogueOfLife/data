@@ -458,6 +458,9 @@ metadata:
 # If true a release will first delete all bare names from the project before it copies data.
 removeBareNames: true
 
+# name, not nameusage identifiers
+stableNameIds: true
+
 # blockedNamePatterns:
 # - '\bsp\.'
 # - '\bsp\b'

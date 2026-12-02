@@ -477,6 +477,9 @@ flagDuplicatesAsProvisional: true
 homotypicConsolidation: true
 homotypicConsolidationThreads: 8
 
+# name, not nameusage identifiers
+stableNameIds: true
+
 # More about decisions 
 # https://github.com/CatalogueOfLife/data/issues/816
 
