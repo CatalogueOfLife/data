@@ -68,3 +68,4 @@ jobs:
           chmod +x ./automation/create_github_label.sh
           chmod +x ./automation/process_json.R
           ./automation/issue_check.sh ${{ inputs.issue_number }}
+          ./automation/issue_check.sh --closed
