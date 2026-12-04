@@ -186,17 +186,6 @@ metadata:
     address: Copenhagen, Denmark
     organisation: University of Copenhagen
    -
-    orcid: 0000-0002-0724-7060
-    given: Stephen
-    family: Garnett
-    city: Darwin
-    country: AU
-    note: Species list Governance group Chair
-    address: Darwin, Australia
-    organisation: Charles Darwin University
-   -
-
-   -
     orcid: 0000-0001-9985-9250
     given: R. Edward
     family: DeWalt
@@ -257,6 +246,25 @@ metadata:
     address: Oostende, Belgium
     organisation: Vlaams Instituut voor de Zee (VLIZ)
    -
+    orcid: 0000-0002-0724-7060
+    given: Stephen
+    family: Garnett
+    city: Darwin
+    country: AU
+    note: COL Governance
+    address: Darwin, Australia
+    organisation: Charles Darwin University 
+   -
+    orcid: 0000-0002-4979-7618
+    given: Congtian
+    family: Lin
+    department: Data Center
+    city: Beijing
+    country: CN
+    note: COL China liaison, Informatics Committee
+    address: Beijing, China
+    organisation: Institute of Zoology, Chinese Academy of Sciences
+   -
     orcid: 0000-0002-7987-0679
     given: David
     family: Nicolson
@@ -311,25 +319,16 @@ metadata:
     address: Oostende, Belgium
     organisation: Vlaams Instituut voor de Zee (VLIZ)
    -
-    orcid: 0000-0002-7775-5300
-    given: Nina
-    family: Wambiji
-    city: Mombasa
-    country: KE
-    note: Global Team
-    address: Mombasa, Kenya
-    organisation: Kenya Marine and Fisheries Research Institute
-   -
     given: Haylee
     family: Weaver
     department: Department of the Environment
     city: Canberra
     country: AU
-    note: Global Team
+    note: COL Governance
     address: Canberra, Australia
     organisation: Australian Government
    -
-    given: Mathew
+    given: Matthew
     family: Yoder
     city: Champaign
     state: IL
@@ -344,7 +343,7 @@ metadata:
     department: FADA
     city: Brussels
     country: BE
-    note: Global Team
+    note: FADA liaison, COL Governance
     address: Brussels, Belgium
     organisation: Royal Belgian Institute of Natural Sciences (RBINS)
    -
@@ -354,28 +353,18 @@ metadata:
     city: Petrópolis, Manaus
     state: State of Amazonas, 69055-010
     country: BR
-    note: Global Team
+    note: Taxonomy Committee
     address: Petrópolis, Manaus, State of Amazonas, 69055-010, Brazil
     organisation: Centro de Estudos dos Quelônios da Amazônia - CEQUA
-   -
-    orcid: 0000-0002-3530-013X
-    given: Tobias
-    family: Guldberg Frøslev
-    rorid: 05fjyn938
-    city: Copenhagen
-    country: DK
-    note: Global Team
-    address: Copenhagen, Denmark
-    organisation: Global Biodiversity Information Facility
    -
     orcid: 0000-0001-8861-6317
     given: Sz-Yi
     family: Tsai
     department: TaiCOL, TaiBIF
-    city: Taipei City, Taiwan, Chinese Taipei
-    note: Global Team
+    city: Taipei City
+    note: TaiCOL liaison
     address: Taipei City, Taiwan, Chinese Taipei
-    organisation: Academica Sinica
+    organisation: Academia Sinica
    -
     orcid: 0000-0002-8160-7941
     given: Leen
