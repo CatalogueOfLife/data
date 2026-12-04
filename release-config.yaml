@@ -131,7 +131,7 @@ metadata:
     address: Mexico City, Mexico
     organisation: Catalogue of Life Foundation
    -
-   orcid: 0000-0002-1632-9818
+    orcid: 0000-0002-1632-9818
     given: Camila Andrea
     family: Plata Corredor
     city: Bogotá
@@ -160,16 +160,6 @@ metadata:
     address: Champaign, IL, United States of America
     organisation: Illinois Natural History Survey
    -
-    orcid: 0000-0003-1691-239X
-    given: Thomas
-    family: Stjernegaard Jeppesen
-    rorid: 05fjyn938
-    city: Copenhagen
-    country: DK
-    note: COL UI Developer
-    address: Copenhagen, Denmark
-    organisation: GBIF
-   -
     given: Ari
     family: Örn
     country: FI
@@ -183,7 +173,7 @@ metadata:
     department: Natural History Museum of Denmark
     city: Copenhagen
     country: DK
-    note: Global Team Chair, Taxonomy Group
+    note: Taxonomy Committee
     address: Copenhagen, Denmark
     organisation: University of Copenhagen
    -
@@ -192,7 +182,7 @@ metadata:
     family: Hobern
     city: Canberra
     country: AU
-    note: Taxonomy Group Chair
+    note: Informatics advisor
     address: Canberra, Australia
     organisation: Catalogue of Life Australia
    -
@@ -292,6 +282,16 @@ metadata:
     address: Canberra, Australia
     organisation: Australian National Botanic Gardens
    -
+    orcid: 0000-0003-1691-239X
+    given: Thomas
+    family: Stjernegaard Jeppesen
+    rorid: 05fjyn938
+    city: Copenhagen
+    country: DK
+    note: COL UI Developer
+    address: Copenhagen, Denmark
+    organisation: GBIF
+    -
     orcid: 0000-0002-1703-5723
     given: Ji
     family: Li-Qiang
