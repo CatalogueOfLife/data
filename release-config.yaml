@@ -2,9 +2,9 @@
 
 # dataset metadata with project variables to be applied to each release
 metadata:
-  alias: "COL{date,yy}"
+  alias: "COL{date,yy} BR"
   title: Catalogue of Life 
-  version: Annual Checklist 2026
+  version: 2026 BR
   completeness: 85
   confidence: 5
   description: |
@@ -12,7 +12,7 @@ metadata:
     Continuous progress is made towards completion, but for now, it probably includes just over 85% of the world’s known extant species. (The Catalogue of Life executive editor estimates 2.4M extant species on the planet recognized by taxonomists at present time). 
     This means that for many groups it continues to be deficient, and users may notice that many species are still missing from the Catalogue.
 
-    ### What’s new in 2026 Annual Checklist?     
+    ### What’s new in 2026?
           
       #### New global checklists:
           
