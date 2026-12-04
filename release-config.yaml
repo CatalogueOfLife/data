@@ -2,9 +2,9 @@
 
 # dataset metadata with project variables to be applied to each release
 metadata:
-  alias: "COL{date,yy} BR"
+  alias: "COL{date,yy} Base"
   title: Catalogue of Life 
-  version: 2026 BR
+  version: 2026 Base
   completeness: 85
   confidence: 5
   description: |
@@ -20,9 +20,9 @@ metadata:
        * SF Miscellaneous Insecta replaced SF Grylloblattodea and expanded to include the superorder †Archaeorthoptera along with the orders Archaeognatha, †Cnemidolestida, †Eoblattida, Notoptera, Reculida, and Zygentoma in June 2026.
        * SF Blattodea replaced SF Isoptera and SF Cockroach in July 2026.
           
-      #### 115 checklists have been updated:
+      #### 115 checklists have been updated since the 2025 release:
           
-       * 3i Auchenorrhyncha _(17 updates since the 2025 Annual Checklist)_      
+       * 3i Auchenorrhyncha _(17 updates)_      
        * Alucitoidea _(4 updates)_
        * AntCat _(3 updates)_
        * Bryonames _(4 updates)_
@@ -83,7 +83,7 @@ metadata:
        * All checklists hosted in TaxonWorks software (SFs, 3i Auchenorrhyncha, Entiminae, GLI, WCO, WOL) have been processed using the new exporter since March 2026.
        * The Species Files checklists for Coleorrhyncha, Embioptera, Grylloblattodea, Mantophasmatodea, †Permopsocida, Zoraptera, and Isoptera were consolidated into SF Miscellaneous Insecta and SF Blattodea and retired from CoL as independent entries in July 2026.
        * All CoL sectors were synchronized in a single event in August 2026.
-       * All 66 WoRMS checklists were assessed prior to the 2026 Annual Checklist release in November 2026.
+       * All 66 WoRMS checklists were assessed prior to the 2026 release in November 2026.
        * Virtually all cases of homonymy among the accepted names of all ranks under each of the Codes have been resolved throughout the entire Catalogue in July – November 2026.
 
      
