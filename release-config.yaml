@@ -167,7 +167,7 @@ metadata:
     country: AU
     note: COL Informatics Advisor
     address: Canberra, Australia
-    organisation: Catalogue of Life Australia
+    organisation: Catalogue of Life Foundation
     - 
     given: Ari
     family: Örn
@@ -278,7 +278,7 @@ metadata:
     given: Richard
     family: Pyle
     city: Honolulu
-    state: Hawaii
+    state: HI
     country: US
     note: ZooBank liaison
     address: Honolulu, Hawaii, United States of America
@@ -351,7 +351,7 @@ metadata:
     given: Scott
     family: Thomson
     city: Petrópolis, Manaus
-    state: State of Amazonas, 69055-010
+    state: State of Amazonas
     country: BR
     note: Taxonomy Committee
     address: Petrópolis, Manaus, State of Amazonas, 69055-010, Brazil
