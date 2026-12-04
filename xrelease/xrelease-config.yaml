@@ -4,9 +4,9 @@
 
 # dataset metadata with project variables to be applied to each release
 metadata:
-  alias: "COL{date,yy.M} XR"
+  alias: "COL{date,yy.M}"
   title: Catalogue of Life
-  version: "{date,yyyy-MM-dd} XR" # Annual Checklist 2025 XR
+  version: "{date,yyyy}" # annual release: "2026"
   completeness: 90
   confidence: 4  
   description: |
