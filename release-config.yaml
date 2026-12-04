@@ -122,6 +122,24 @@ metadata:
     address: Champaign, IL, United States of America
     organisation: Illinois Natural History Survey
    -
+    orcid: 0000-0002-3951-4856
+    given: Diana Raquel
+    family: Hernández Robles
+    city: Mexico City
+    country: MX
+    note: COL Editor
+    address: Mexico City, Mexico
+    organisation: Catalogue of Life Foundation
+   -
+  orcid: 0000-0002-1632-9818
+    given: Camila Andrea
+    family: Plata Corredor
+    city: Bogotá
+    country: CO
+    note: COL Editor
+    address: Bogotá, Colombia
+    organisation: Catalogue of Life Foundation  
+   - 
     orcid: 0000-0001-7757-1889
     given: Markus
     family: Döring
@@ -141,24 +159,6 @@ metadata:
     note: COL Data Manager
     address: Champaign, IL, United States of America
     organisation: Illinois Natural History Survey
-   -
-    orcid: 0000-0002-3951-4856
-    given: Diana Raquel
-    family: Hernández Robles
-    city: Mexico City
-    country: MX
-    note: COL Editor
-    address: Mexico City, Mexico
-    organisation: Catalogue of Life Foundation
-   -
-    orcid: 0000-0002-1632-9818
-    given: Camila Andrea
-    family: Plata Corredor
-    city: Bogotá
-    country: CO
-    note: COL Editor
-    address: Bogotá, Colombia
-    organisation: Catalogue of Life Foundation
    -
     orcid: 0000-0003-1691-239X
     given: Thomas
