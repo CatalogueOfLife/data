@@ -195,14 +195,7 @@ metadata:
     address: Darwin, Australia
     organisation: Charles Darwin University
    -
-    orcid: 0000-0001-7909-4166
-    given: Holly
-    family: Little
-    city: Washington DC
-    country: US
-    note: Paleo group chair
-    address: Washington DC, United States of America
-    organisation: Smithsonian Institution
+
    -
     orcid: 0000-0001-9985-9250
     given: R. Edward
@@ -219,7 +212,7 @@ metadata:
     family: Miller
     city: Copenhagen
     country: DK
-    note: COL+ Partnership
+    note: COL Partnership
     address: Copenhagen, Denmark
     organisation: GBIF
    -
@@ -241,46 +234,64 @@ metadata:
     department: Beaty Biodiversity Museum
     city: Vancouver
     country: CA
-    note: Taxonomy Group
+    note: FishBase liaison
     address: Vancouver, Canada
     organisation: University of British Columbia
-   -
+   - 
     orcid: 0000-0002-8840-2121
     given: Maria Marta
     family: Cigliano
     department: Museo de La Plata
     city: Buenos Aires
     country: AR
-    note: Global Team, Taxonomy Group
+    note: Taxonomy Committee
     address: Buenos Aires, Argentina
     organisation: Universidad Nacional de La Plata
-   -
-    orcid: 0000-0003-2362-0328
-    given: Mark John
-    family: Costello
-    city: Auckland
-    country: NZ
-    note: Taxonomy Group
-    address: Auckland, New Zealand
-    organisation: University of Auckland
    -
     orcid: 0000-0002-2168-9471
     given: Wim
     family: Decock
     city: Oostende
     country: BE
-    note: WoRMS liaison
+    note: WoRMS taxonomy liaison
     address: Oostende, Belgium
     organisation: Vlaams Instituut voor de Zee (VLIZ)
    -
-    orcid: 0000-0001-5737-8803
-    given: Anne
-    family: Fuchs
-    city: Canberra
-    country: AU
-    note: Global Team
-    address: Canberra, Australia
-    organisation: Australian National Botanic Gardens
+    orcid: 0000-0002-7987-0679
+    given: David
+    family: Nicolson
+    city: Washington, D.C.
+    country: US
+    note: ITIS taxonomy liaison
+    address: Washington, D.C., United States of America
+    organisation: US Geological Survey / Smithsonian Institution
+   -
+    orcid: 0000-0003-0768-1286
+    given: Richard
+    family: Pyle
+    city: Honolulu
+    state: Hawaii
+    country: US
+    note: ZooBank liaison
+    address: Honolulu, Hawaii, United States of America
+    organisation: Bernice Pauahi Bishop Museum
+   -
+    given: Lauren
+    family: Raz
+    city: Bogotá
+    country: CO
+    note: Taxonomy Committee
+    address: Bogotá, Colombia
+    organisation: National University of Colombia
+   -
+    orcid: 0000-0001-6215-3617
+    given: Tim
+    family: Robertson
+    city: Copenhagen
+    country: DK
+    note: Informatics Committee
+    address: Copenhagen, Denmark
+    organisation: GBIF
    -
     orcid: 0000-0003-1691-239X
     given: Thomas
@@ -291,87 +302,12 @@ metadata:
     note: COL UI Developer
     address: Copenhagen, Denmark
     organisation: GBIF
-    -
-    orcid: 0000-0002-1703-5723
-    given: Ji
-    family: Li-Qiang
-    department: Key Laboratory of Animal Ecology and Conservation Biology
-    city: Beijing
-    country: CN
-    note: Global Team
-    address: Beijing, China
-    organisation: Chinese Academy of Sciences
-   -
-    orcid: 0000-0001-9907-4779
-    given: Jeyaraney
-    family: Kathirithamby
-    department: Department of Zoology
-    country: GB
-    note: Taxonomy Group
-    address: United Kingdom
-    organisation: University of oxford
-   -
-    orcid: 0000-0002-7987-0679
-    given: David
-    family: Nicolson
-    city: Washington, D.C.
-    country: US
-    note: Global Team, Taxonomy Group
-    address: Washington, D.C., United States of America
-    organisation: US Geological Survey / Smithsonian Institution
-   -
-    orcid: 0000-0003-0768-1286
-    given: Richard
-    family: Pyle
-    city: Honolulu
-    state: Hawaii
-    country: US
-    note: Global Team, Taxonomy Group
-    address: Honolulu, Hawaii, United States of America
-    organisation: Bernice Pauahi Bishop Museum
-   -
-    given: Lauren
-    family: Raz
-    city: Bogotá
-    country: CO
-    note: Global Team, Taxonomy Group
-    address: Bogotá, Colombia
-    organisation: National University of Colombia
-   -
-    orcid: 0000-0003-1887-5211
-    given: Tony
-    family: Rees
-    note: Taxonomy Group
-   -
-    orcid: 0000-0001-6215-3617
-    given: Tim
-    family: Robertson
-    city: Copenhagen
-    country: DK
-    note: Information Systems Group
-    address: Copenhagen, Denmark
-    organisation: GBIF
-   -
-    given: Michael
-    family: Ruggiero
-    city: Washington, D.C.
-    country: US
-    note: Taxonomy Group
-    address: Washington, D.C., United States of America
-    organisation: Smithsonian Institution
-   -
-    given: Jacek
-    family: Swedo
-    country: PL
-    note: Taxonomy Group
-    address: Poland
-    organisation: University of Gdansk
-   -
+   - 
     given: Bart
     family: Vanhoorne
     city: Oostende
     country: BE
-    note: Information Systems Group
+    note: WoRMS informatics liaison
     address: Oostende, Belgium
     organisation: Vlaams Instituut voor de Zee (VLIZ)
    -
