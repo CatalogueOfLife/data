@@ -131,7 +131,14 @@ metadata:
     address: Champaign, IL, United States of America
     organisation: Illinois Natural History Survey
    -
-
+    orcid: 0000-0001-6492-4016
+    given: Donald
+    family: Hobern
+    city: Canberra
+    country: AU
+    note: COL Informatics Advisor
+    address: Canberra, Australia
+    organisation: Catalogue of Life Foundation
    -
     given: Ari
     family: Örn
@@ -149,15 +156,6 @@ metadata:
     note: Global Team Chair, Taxonomy Group
     address: Copenhagen, Denmark
     organisation: University of Copenhagen
-   -
-    orcid: 0000-0001-6492-4016
-    given: Donald
-    family: Hobern
-    city: Canberra
-    country: AU
-    note: Taxonomy Group Chair
-    address: Canberra, Australia
-    organisation: Catalogue of Life Australia
    -
     orcid: 0000-0001-9985-9250
     given: R. Edward
@@ -205,7 +203,7 @@ metadata:
     department: Beaty Biodiversity Museum
     city: Vancouver
     country: CA
-    note: Taxonomy Group
+    note: FishBase liaison
     address: Vancouver, Canada
     organisation: University of British Columbia
    -
