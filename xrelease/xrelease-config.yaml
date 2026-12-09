@@ -316,7 +316,7 @@ metadata:
     city: Honolulu
     state: Hawaii
     country: US
-    note: Global Team, Taxonomy Group
+    note: ZooBank liaison
     address: Honolulu, Hawaii, United States of America
     organisation: Bernice Pauahi Bishop Museum
    -
@@ -327,11 +327,6 @@ metadata:
     note: Taxonomy Committee
     address: Bogotá, Colombia
     organisation: National University of Colombia
-   -
-    orcid: 0000-0003-1887-5211
-    given: Tony
-    family: Rees
-    note: Taxonomy Group
    -
     orcid: 0000-0001-6215-3617
     given: Tim
