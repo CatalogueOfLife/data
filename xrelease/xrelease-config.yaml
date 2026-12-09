@@ -131,15 +131,7 @@ metadata:
     address: Champaign, IL, United States of America
     organisation: Illinois Natural History Survey
    -
-    orcid: 0000-0003-1691-239X
-    given: Thomas
-    family: Stjernegaard Jeppesen
-    rorid: 05fjyn938
-    city: Copenhagen
-    country: DK
-    note: COL UI Developer
-    address: Copenhagen, Denmark
-    organisation: GBIF
+
    -
     given: Ari
     family: Örn
@@ -350,14 +342,6 @@ metadata:
     address: Copenhagen, Denmark
     organisation: GBIF
    -
-    given: Michael
-    family: Ruggiero
-    city: Washington, D.C.
-    country: US
-    note: Taxonomy Group
-    address: Washington, D.C., United States of America
-    organisation: Smithsonian Institution
-   -
     orcid: 0000-0002-6073-3658
     given: Guido
     family: Sauter
@@ -367,12 +351,15 @@ metadata:
     address: Bern, Switserland
     organisation: Plazi
    -
-    given: Jacek
-    family: Swedo
-    country: PL
-    note: Taxonomy Group
-    address: Poland
-    organisation: University of Gdansk
+    orcid: 0000-0003-1691-239X
+    given: Thomas
+    family: Stjernegaard Jeppesen
+    rorid: 05fjyn938
+    city: Copenhagen
+    country: DK
+    note: COL UI Developer
+    address: Copenhagen, Denmark
+    organisation: GBIF
    -
     given: Bart
     family: Vanhoorne
@@ -382,21 +369,12 @@ metadata:
     address: Oostende, Belgium
     organisation: Vlaams Instituut voor de Zee (VLIZ)
    -
-    orcid: 0000-0002-7775-5300
-    given: Nina
-    family: Wambiji
-    city: Mombasa
-    country: KE
-    note: Global Team
-    address: Mombasa, Kenya
-    organisation: Kenya Marine and Fisheries Research Institute
-   -
     given: Haylee
     family: Weaver
     department: Department of the Environment
     city: Canberra
     country: AU
-    note: Global Team
+    note: COL Governance
     address: Canberra, Australia
     organisation: Australian Government
    -
@@ -415,7 +393,7 @@ metadata:
     department: FADA
     city: Brussels
     country: BE
-    note: Global Team
+    note: COL Governance
     address: Brussels, Belgium
     organisation: Royal Belgian Institute of Natural Sciences (RBINS)
    -
@@ -423,28 +401,18 @@ metadata:
     given: Scott
     family: Thomson
     city: Petrópolis, Manaus
-    state: State of Amazonas, 69055-010
+    state: State of Amazonas
     country: BR
-    note: Global Team
+    note: Taxonomy Committee
     address: Petrópolis, Manaus, State of Amazonas, 69055-010, Brazil
     organisation: Centro de Estudos dos Quelônios da Amazônia - CEQUA
-   -
-    orcid: 0000-0002-3530-013X
-    given: Tobias
-    family: Guldberg Frøslev
-    rorid: 05fjyn938
-    city: Copenhagen
-    country: DK
-    note: Global Team
-    address: Copenhagen, Denmark
-    organisation: Global Biodiversity Information Facility
    -
     orcid: 0000-0001-8861-6317
     given: Sz-Yi
     family: Tsai
     department: TaiCOL, TaiBIF
     city: Taipei City, Taiwan, Chinese Taipei
-    note: Global Team
+    note: TaiCOL liaison
     address: Taipei City, Taiwan, Chinese Taipei
     organisation: Academica Sinica
    -
