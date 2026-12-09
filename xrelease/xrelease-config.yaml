@@ -273,31 +273,22 @@ metadata:
     address: Sofia, Bulgaria
     organisation: Pensoft Publishers
    -
-    orcid: 0000-0002-1703-5723
-    given: Ji
-    family: Li-Qiang
-    department: Key Laboratory of Animal Ecology and Conservation Biology
+    orcid: 0000-0002-4979-7618
+    given: Congtian
+    family: Lin
+    department: Data Center
     city: Beijing
     country: CN
-    note: Global Team
+    note: Informatics Committee
     address: Beijing, China
-    organisation: Chinese Academy of Sciences
-   -
-    orcid: 0000-0001-9907-4779
-    given: Jeyaraney
-    family: Kathirithamby
-    department: Department of Zoology
-    country: GB
-    note: Taxonomy Group
-    address: United Kingdom
-    organisation: University of oxford
+    organisation: Institute of Zoology, Chinese Academy of Sciences
    -
     orcid: 0000-0002-7987-0679
     given: David
     family: Nicolson
     city: Washington, D.C.
     country: US
-    note: Global Team, Taxonomy Group
+    note: ITIS Taxonomy liaison
     address: Washington, D.C., United States of America
     organisation: US Geological Survey / Smithsonian Institution
    -
