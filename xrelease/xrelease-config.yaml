@@ -159,15 +159,6 @@ metadata:
     address: Canberra, Australia
     organisation: Catalogue of Life Australia
    -
-    orcid: 0000-0002-0724-7060
-    given: Stephen
-    family: Garnett
-    city: Darwin
-    country: AU
-    note: Species list Governance group Chair
-    address: Darwin, Australia
-    organisation: Charles Darwin University
-   -
     orcid: 0000-0001-9985-9250
     given: R. Edward
     family: DeWalt
@@ -233,36 +224,27 @@ metadata:
     department: Museo de La Plata
     city: Buenos Aires
     country: AR
-    note: Global Team, Taxonomy Group
+    note: Taxonomy Committee
     address: Buenos Aires, Argentina
     organisation: Universidad Nacional de La Plata
-   -
-    orcid: 0000-0003-2362-0328
-    given: Mark John
-    family: Costello
-    city: Auckland
-    country: NZ
-    note: Taxonomy Group
-    address: Auckland, New Zealand
-    organisation: University of Auckland
    -
     orcid: 0000-0002-2168-9471
     given: Wim
     family: Decock
     city: Oostende
     country: BE
-    note: WoRMS liaison
+    note: WoRMS Taxonomy liaison
     address: Oostende, Belgium
     organisation: Vlaams Instituut voor de Zee (VLIZ)
    -
-    orcid: 0000-0001-5737-8803
-    given: Anne
-    family: Fuchs
-    city: Canberra
+    orcid: 0000-0002-0724-7060
+    given: Stephen
+    family: Garnett
+    city: Darwin
     country: AU
-    note: Global Team
-    address: Canberra, Australia
-    organisation: Australian National Botanic Gardens
+    note: Species list Governance group Chair
+    address: Darwin, Australia
+    organisation: Charles Darwin University
    -
     orcid: 0000-0001-8558-6845
     given: Teodor
