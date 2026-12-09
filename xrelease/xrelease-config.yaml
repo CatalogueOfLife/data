@@ -324,7 +324,7 @@ metadata:
     family: Raz
     city: Bogotá
     country: CO
-    note: Global Team, Taxonomy Group
+    note: Taxonomy Committee
     address: Bogotá, Colombia
     organisation: National University of Colombia
    -
@@ -338,7 +338,7 @@ metadata:
     family: Robertson
     city: Copenhagen
     country: DK
-    note: Information Systems Group
+    note: Informatics Committee
     address: Copenhagen, Denmark
     organisation: GBIF
    -
@@ -365,7 +365,7 @@ metadata:
     family: Vanhoorne
     city: Oostende
     country: BE
-    note: Information Systems Group
+    note: WoRMS Informatics liaison
     address: Oostende, Belgium
     organisation: Vlaams Instituut voor de Zee (VLIZ)
    -
@@ -411,10 +411,10 @@ metadata:
     given: Sz-Yi
     family: Tsai
     department: TaiCOL, TaiBIF
-    city: Taipei City, Taiwan, Chinese Taipei
+    city: Taipei City
     note: TaiCOL liaison
     address: Taipei City, Taiwan, Chinese Taipei
-    organisation: Academica Sinica
+    organisation: Academia Sinica
    -
     orcid: 0000-0002-8160-7941
     given: Leen
