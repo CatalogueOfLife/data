@@ -40,8 +40,8 @@ metadata:
     Additional sources were merged for selected groups with gaps including Tenebrionidae, Braconidae, Chrysididae and other Coleoptera and Hymenoptera families, as well as hybrid names in Cichorieae.
     Links to the Biodiversity Heritage Library were added to existing names. 
 
-    This Extended Release builds on the COL 2026 Base {base.version} ({base.alias}), which includes updates to 115 Checklists that occurred along  the year. It merged [#names] from [#####] 
-    sources. 
+    This Extended Release builds on the COL 2026 Base {base.version} ({base.alias}), which includes updates to 115 Checklists that occurred along  the year. It merged [#mergedNames] from 
+    [#mergedSources] sources. 
 
     In total, COL 2026 included [13,729] taxa from family to infraspecies described in 2026. 
 
