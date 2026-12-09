@@ -11,17 +11,17 @@ metadata:
   confidence: 4  
   description: |
     The **Catalogue of Life (COL)** aims to build a comprehensive catalogue of all known species on Earth. It currently includes {metrics.taxaByRankCount.species,#,##0} accepted species, both extant and extinct. 
-    Although this number is close to recent estimates of global species diversity ([Wiens et al, 2026](https://doi.org/10.1073/pnas.2530656123) and [Cheng et al, 2025](https://doi.org/10.1111/1749-4877.12809))
+    Although this number is close to recent estimates of global species diversity ([Wiens et al, 2026](https://doi.org/10.1073/pnas.2530656123) and [Cheng et al, 2025](https://doi.org/10.1111/1749-4877.12809)),
     gaps remain in several taxonomic groups. 
     
     To build a dynamic, continuously updated catalogue, COL incorporates information from sources through a two-phase process.
-    The first brings together non-overlapping global species checklists curated and verified by taxonomic experts specifically for the Catalogue of Life, producing a **Base Release**. 
+    The first brings together non-overlapping global species checklists curated and verified by taxonomic experts specifically for the Catalogue of Life, producing a Base Release. 
     The second builds on this foundation and helps address gaps. It merges complementary information from thousands of global, regional, national and management checklists, 
-    as well as digitised literature available through COL's infrastructure, [ChecklistBank](https://www.checklistbank.org/). This phase combines programmatic integration
-    with editorial quality control producing an **Extended Release**.
+    as well as digitised literature available through COL's infrastructure, [ChecklistBank](https://www.checklistbank.org/). This phase combines programmatic data merging 
+    with editorial quality control, producing a more comprehensive Catalogue of Life.
         
-    The expert-curated content from the global species checklists is preserved, while the information merged from additional sources can easily be identified by all users: with an icon
-    in the interfaces and with the 'merged' field when downloading the dataset, or subsets of it. This information comprises additional names, name relations, authorships, references, 
+    The expert-curated content from the global species checklists is preserved, while the information merged from additional sources can easily be identified by all users through an icon
+    in the interfaces and with the 'merged' field when downloading the dataset or subsets of it. This information comprises additional names, name relations, authorships, references, 
     vernacular names and distribution information. It also incorporates {metrics.namesByTypeCount.identifier,#,##0} molecular identifiers, including Barcode Index Numbers (BINs) and DNA-based Species Hypotheses (SH).
     Higher-level taxonomy is added only for selected groups with significant gaps.
 
@@ -35,21 +35,21 @@ metadata:
     File Miscellaneous Insecta replaced SF Grylloblattodea and expanded to include the superorder †Archaeorthoptera along with the orders Archaeognatha, †Cnemidolestida, †Eoblattida, 
     Notoptera, Reculida, and Zygentoma. Species File Blattodea replaced SF Isoptera and SF Cockroach. 
 
-    Parts of the Managemnet Classification were revised, including Hymenoptera (aligned with ITIS), Protozoa (aligned with IRMNG) and Coleoptera (aligned in part with 
+    Parts of the Management Classification were revised, including Hymenoptera (aligned with ITIS), Protozoa (aligned with IRMNG) and Coleoptera (aligned in part with 
     [Bouchard et al, 2024](https://doi.org/10.3897/zookeys.1194.106440)).
     Additional sources were merged for selected groups with gaps including Tenebrionidae, Braconidae, Chrysididae and other Coleoptera and Hymenoptera families, as well as hybrid names in Cichorieae.
     Links to the Biodiversity Heritage Library were added to existing names. 
 
-    This Extended Release builds on the COL 2026 Base Release ({base.alias}), which includes updates to 115 Checklists that occurred over the year. It merged {metrics.mergedUsagesCount,#,##0} names from
+    This release builds on the COL 2026 Base Release ({base.alias}), which includes updates to 115 Checklists that occurred throughout the year. It merged {metrics.mergedUsagesCount,#,##0} names from
     {mergeSources,#,##0} sources. 
 
-    In total, COL 2026 included 13,729 taxa from family to infraspecies described in 2026. 
+    In total, COL 2026 included more than 13,000 taxa from family to infraspecific ranks described in 2026. 
 
     ### Data quality and feedback 
     
-    The Catalogue of Life undergoes continuous quality-control, combining programmatic checks with editorial review. Each monthly release incorporated editorial adjustments based on issues
-    detected by ChecklistBank, the analysis of recurring error patterns, and feedback from data curators and users. These include addressing taxonomic and nomenclatural inconsistencies,
-    refining integration rules, and including or excluding data sources. Despite these efforts, inconsistencies may still arise fron the integration of overlapping sources with 
+    The Catalogue of Life undergoes continuous quality control, combining programmatic checks with editorial review. Each monthly release incorporated editorial adjustments based on issues
+    detected by ChecklistBank, the analysis of recurring error patterns, and feedback from data curators and users. These adjustments included addressing taxonomic and nomenclatural inconsistencies,
+    refining integration rules, and including or excluding data sources. Despite these efforts, inconsistencies may still arise from the integration of overlapping sources with 
     different taxonomic treatments. Users seeking content exclusively from the global species checklists can consult the Base Release. 
     
     Users are encouraged to report suspected issues through the [COL’s data GitHub repository](https://github.com/CatalogueOfLife/data/issues/new?template=xcol-content-feedback.md). 
