@@ -10,26 +10,48 @@ metadata:
   completeness: 90
   confidence: 4  
   description: |
-    The Catalogue of Life is building a comprehensive catalogue of all known species on Earth. To achieve it, its assembly process comprises two major phases.
-    The first phase brings together information curated and verified by experts specifically for the Catalogue of Life at a global level. 
-    The result of this phase, the Base Release, is a dataset published monthly and annually. 
-    Current and historical versions are available for use and consultation on [Catalogue of Life’s website](https://www.catalogueoflife.org/) as well as its infrastructure,
-    [ChecklistBank](https://www.checklistbank.org/).
+    The **Catalogue of Life (COL)** aims to build a comprehensive catalogue of all known species on Earth. It currently includes [#accepted species] accepted species, both extant and extinct. 
+    Although this number is close to recent estimates of global species diversity ([Wiens et al, 2026](https://doi.org/10.1073/pnas.2530656123) and [Cheng et al, 2025](https://doi.org/10.1111/1749-4877.12809))
+    gaps remain in several taxonomic groups. 
     
-    The second phase builds on the Base Release {base.version} ({base.alias}) by programmatically integrating additional information from {mergeSources} overlapping taxonomic and nomenclatural
-    sources - global, regional, national and management data sources (checklists), as well as from digitised literature available through ChecklistBank.
-    The result of this phase, the Extended Release (COL XR), is a separate dataset published monthly and annually.
+    To build a dynamic, continuously updated catalogue, COL incorporates information from sources through a two-phase process.
+    The first brings together non-overlapping global species checklists curated and verified by taxonomic experts specifically for the Catalogue of Life, producing a **Base Release**. 
+    The second builds on this foundation and helps address gaps. It merges complementary information from thousands of global, regional, national and management checklists, 
+    as well as digitised literature available through COL's infrastructure, [ChecklistBank](https://www.checklistbank.org/). This phase combines programmatic integration
+    with editorial quality control producing an **Extended Release**.
+        
+    The expert-curated content from the global species checklists is preserved, while the inormation merged from additional sources can easily be identified by all users: with an icon
+    in the interfaces and with the 'merged' field when downloading the dataset, or subsets of it. This information comprises additional names, name relations, authorships, references, 
+    vernacular names and distribution information. It also incorporates [#BINs + SHs] molecular identifiers, including Barcode Index Numbers (BINs) and DNA-based Species Hypotheses (SH).
+    Higher-level taxonomy is added only for selected groups with significant gaps.
+
+    Both releases are published monthly and annually and are available through the [Catalogue of Life website](https://www.catalogueoflife.org/) and its infrastructure [ChecklistBank]
+    (https://www.checklistbank.org/).
+
+    The Catalogue of Life is the taxonomic data reconciliation currently used by [GBIF](https://www.gbif.org/). 
+
+    ## **Catalogue of Life 2026**
+    During 2026, the Base Release expanded by including two beetle families in Hava's Catalogue of Selected Coleoptera Families (Mycetophagidae and Dermestidae). Additionally, Species
+    File Miscellaneous Insecta replaced SF Grylloblattodea and expanded to include the superorder †Archaeorthoptera along with the orders Archaeognatha, †Cnemidolestida, †Eoblattida, 
+    Notoptera, Reculida, and Zygentoma. Species File Blattodea replaced SF Isoptera and SF Cockroach. 
+
+    Parts of the Managemnet Classification were revised, including Hymenoptera (aligned with ITIS), Protozoa (aligned with IRMNG) and Coleoptera (aligned in part with 
+    [Bouchard et al, 2024](https://doi.org/10.3897/zookeys.1194.106440)).
+    Additional sources were merged for selected groups with gaps including Tenebrionidae, Braconidae, Chrysididae and other Coleoptera and Hymenoptera families, as well as hybrid names in Cichorieae.
+    Links to the Biodiversity Heritage Library were added to existing names. 
+
+    This Extended Release builds on the COL 2026 Base {base.version} ({base.alias}), which includes updates to 115 Checklists that occurred along  the year. It merged [#names] from [#####] 
+    sources. 
+
+    In total, COL 2026 included [13,729] taxa from family to infraspecies described in 2026. 
+
+    ### Data quality and feedback 
     
-    The Extended Release is the current taxonomic framework used by [GBIF](https://www.gbif.org/). It addresses several gaps in the Base Release and enriches 
-    existing names with additional information such as authorships, references and vernacular names. It also incorporates molecular data, including barcode index numbers 
-    and operational taxon units. Higher-level taxonomy is added only for selected groups with significant gaps.
-    The additional information included in COL XR is easily identified on the Catalogue of Life website using the XR icon. When downloading the dataset, or subsets of it, 
-    the 'merged' field can be used to distinguish integrated information from content originating in the Base Release. The original content contributed through the Catalogue of Life Base Release
-    is preserved, while additional information is integrated alongside it.
+    The Catalogue of Life undergoes continuous quality-control, combining programmatic checks with editorial review. Each monthly release incorporated editorial adjustments based on issues
+    detected by ChecklistBank, the analysis of recurring error patterns, and feedback from data curators and users. These include addressing taxonomic and nomenclatural inconsistencies,
+    refining integration rules, and including or excluding data sources. Despite these efforts, inconsistencies may still arise fron the integration of overlapping sources with 
+    different taxonomic treatments. Users seeking content exclusively from the global species checklists can consult the Base Release. 
     
-    Users interested in the expert-curated source catalogue without additional programmatic integrations should consult the Catalogue of Life Base Release.
-    This enhanced process is continuously evolving and undergoes ongoing quality-control checks by COL editors and the wider community.
-    Due to the programmatic nature of COL XR, as well as taxonomic and nomenclatural differences among the data sources used, some issues may arise.
     Users are encouraged to report suspected issues through the [COL’s data GitHub repository](https://github.com/CatalogueOfLife/data/issues/new?template=xcol-content-feedback.md). 
     We will do our best to resolve reported issues as soon as possible.
 
