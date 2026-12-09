@@ -102,6 +102,15 @@ metadata:
     address: Mexico City, Mexico
     organisation: Catalogue of Life Foundation
    -
+    orcid: 0000-0002-1632-9818
+    given: Camila Andrea
+    family: Plata Corredor
+    city: Bogotá
+    country: CO
+    note: COL Editor
+    address: Bogotá, Colombia
+    organisation: Catalogue of Life Foundation
+   -
     orcid: 0000-0001-7757-1889
     given: Markus
     family: Döring
@@ -121,17 +130,6 @@ metadata:
     note: COL Data Manager
     address: Champaign, IL, United States of America
     organisation: Illinois Natural History Survey
-   -
-
-   -
-    orcid: 0000-0002-1632-9818
-    given: Camila Andrea
-    family: Plata Corredor
-    city: Bogotá
-    country: CO
-    note: COL Editor
-    address: Bogotá, Colombia
-    organisation: Catalogue of Life Foundation
    -
     orcid: 0000-0003-1691-239X
     given: Thomas
@@ -178,15 +176,6 @@ metadata:
     address: Darwin, Australia
     organisation: Charles Darwin University
    -
-    orcid: 0000-0001-7909-4166
-    given: Holly
-    family: Little
-    city: Washington DC
-    country: US
-    note: Paleo group chair
-    address: Washington DC, United States of America
-    organisation: Smithsonian Institution
-   -
     orcid: 0000-0001-9985-9250
     given: R. Edward
     family: DeWalt
@@ -202,7 +191,7 @@ metadata:
     family: Miller
     city: Copenhagen
     country: DK
-    note: COL+ Partnership
+    note: COL Partnership
     address: Copenhagen, Denmark
     organisation: GBIF
    -
