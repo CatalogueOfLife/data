@@ -4,6 +4,12 @@ We document here all major editorial changes for each weekly [COL XRelease](http
 Each entry is headed by the dataset version date (`YYYY-MM-DD`), followed when known by links to the ChecklistBank dataset, the release attempt log, and the DOI.
 
 For an automatically generated changelog that offers change metrics please see https://www.catalogueoflife.org/data/changelog
+### 2026-12-09
+- Changes in metadata: description, authors.
+- Change xrelease alias and version, removing XR
+- Exclusion of datasets: 315600, 300930, 22777, 22512, 286001 to avoid merging names from grey literature, wrong names
+- Blocking error names found in Zoobank, COL China, Nortaxa, ITIS and IUCN
+  
 ### 2026-11-04
 - Blocking of Bacillariophyta wrong names in UKSI and COL China and wrong relationships. Correct names can be provided by Dyntaxa or TAXREF
 - Blocking of Plazi dataset 22777 https://github.com/plazi/community/issues/582, https://github.com/CatalogueOfLife/data/issues/1824
