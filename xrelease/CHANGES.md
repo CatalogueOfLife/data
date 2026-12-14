@@ -4,6 +4,9 @@ We document here all major editorial changes for each weekly [COL XRelease](http
 Each entry is headed by the dataset version date (`YYYY-MM-DD`), followed when known by links to the ChecklistBank dataset, the release attempt log, and the DOI.
 
 For an automatically generated changelog that offers change metrics please see https://www.catalogueoflife.org/data/changelog
+### 2026-12-14
+- Inclusion of dataset [8041](https://www.checklistbank.org/dataset/8041/metadata) to fill gap in Hymenoptera. [#1018](https://github.com/CatalogueOfLife/data/issues/1018)
+
 ### 2026-12-09
 - Changes in metadata: description, authors.
 - Change xrelease alias and version, removing XR
