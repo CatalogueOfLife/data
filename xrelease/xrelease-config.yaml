@@ -423,6 +423,9 @@ homotypicConsolidationThreads: 8
 # name, not nameusage identifiers
 stableNameIds: true
 
+# TODO: remove after annual XR 2026 was published - this is only needed as long as the base has no bare names
+baseSourceBareNames: true
+
 # More about decisions 
 # https://github.com/CatalogueOfLife/data/issues/816
 
