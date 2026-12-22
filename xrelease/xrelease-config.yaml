@@ -576,6 +576,9 @@ sourceDatasetExclusion:
  - 22777 # wrong names, relationships, authorities  https://github.com/CatalogueOfLife/data/issues/1824 
  - 22512 # errors in interpretation during digitization. Species assigned to an erroneous synonym. Reported to Plazi https://github.com/plazi/community/issues/585
  - 286001 # higher classification missing, duplicated genera and species with different authors, general errors in digitization. Reported to Plazi https://github.com/plazi/community/issues/588
+ - 37395 # Errors in digitization, authorships. https://github.com/CatalogueOfLife/data/issues/1945  https://github.com/plazi/community/issues/593
+
+
  
  # Blocked datasets due to misspelling detected during the Orthoptera revisión 2025-06
  - 4401 #  Block due to misspellings on the original paper Orthoptera
