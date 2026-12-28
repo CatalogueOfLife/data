@@ -506,7 +506,8 @@ blockedNamePatterns:
  - '\btobedeleted'
  # unwanted patterns from iBOLD https://github.com/gbif/backbone-feedback/issues/28#issuecomment-2220382593
  - '\b(spnr|nr|nsp|morphospecies|Gen novum)\b'
- - '\b(indet|indeterminate)\b' # to be removed after 21 September as its part of the name parser then
+ # to be removed after 21 September as its part of the name parser then
+ - '\b(indet|indeterminate)\b' 
  # unwanted hybrid placeholders from GRIN
  - '\bhybr\b'
  # patterns from Plazi
@@ -520,6 +521,8 @@ blockedNamePatterns:
   # unwanted patterns from PR2 https://github.com/CatalogueOfLife/data/issues/1597 
   # and https://github.com/CatalogueOfLife/data/issues/1686
  - '^[A-Za-z0-9]+-lineage$'
+ # https://github.com/CatalogueOfLife/data/issues/1949
+ - '(?i)\bincertae\b'
 
 # epithets keyed by family
 basionymExclusions:
